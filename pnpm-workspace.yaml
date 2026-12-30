@@ -4,3 +4,4 @@ packages:
   - playgrounds
   - test/fixtures/**
   - docs
+trustLockfile: true
